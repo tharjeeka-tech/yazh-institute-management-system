@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>COURSE AND DETAILS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+	 integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+	 
+	 
+	 <style>
+	 		body{
+	 				margin: 20px;
+	 			    background-image:url("/p_img/smokeyblue.jpg") ;
+	 			  	background-size: cover;
+	 				background-position: center;
+	 		        font-family: Arial, sans-serif;
+	 		    	min-height:100vh;
+	 				overflow-y:auto;
+	 		        color:black;
+	 		  		
+	 			}
+				.btn{
+					background-color:darkblue;
+					align:center;
+					margin:50px;
+				}
+	</style>			
+	 
+  </head>
+ 
+  <body>
+
+	<div class="container text-center">
+    <h1><strong>COURSE AND DETAILS</strong></h1>
+	
+	<table class="table table-striped-columns">
+	  <thead class="table-dark">
+	    <tr>
+	      <th scope="col">COURSE</th>
+	      <th scope="col">TRAINER</th>
+	      <th scope="col">DURATION</th>
+	      <th scope="col">FEE</th>
+		  <th scope="col">COMPLETION LEVEL</th>
+	    </tr>
+	  </thead>
+	  <tbody>
+	    <tr>
+	      <th scope="row">java</th>
+	      <td>Ganesh</td>
+	      <td>8-6 months</td>
+	      <td>Rs.100000</td>
+		  <td>NVQ-5</td>
+	    </tr>
+	    <tr>
+	      <th scope="row">dotnet</th>
+	      <td>Asha</td>
+	      <td>5 months</td>
+	      <td>Rs.80000</td>
+		  <td>NVQ-4</td>
+	    </tr>
+	    <tr>
+	      <th scope="row">phython</th>
+	      <td>Sai</td>
+	      <td>4-5 months</td>
+	      <td>Rs.100000</td>
+		  <td>NVQ-6</td>
+	    </tr>
+		<tr>
+		      <th scope="row">HTML</th>
+		      <td>Bagavan</td>
+		      <td>2 months</td>
+		      <td>Rs.50000</td>
+			  <td>NVQ-5</td>
+		 </tr>
+		 <tr>
+		       <th scope="row">Networking</th>
+		       <td>Venkat</td>
+		       <td>5 months</td>
+		       <td>Rs.60000</td>
+		 	  <td>NVQ-5</td>
+		 </tr>
+		 <tr>
+		       <th scope="row">Cloud</th>
+		       <td>Praveen</td>
+		       <td>6-7 months</td>
+		       <td>Rs.110000</td>
+		 	  <td>NVQ-5</td>
+		 </tr>
+		 <tr>
+		 	<th scope="row">php</th>
+		 	<td>Manikandan</td>
+		 	<td>5 months</td>
+		 	<td>Rs.80000</td>
+		 	<td>NVQ-4</td>
+		 </tr>
+		 <tr>
+		    <th scope="row">devOps</th>
+		 	<td>Sharuk</td>
+		 	<td>8-9 months</td>
+		 	<td>Rs.120000</td>
+		 	<td>NVQ-5</td>
+		 </tr>
+	  </tbody>
+	</table>
+	</div>
+	<a class="btn btn-outline-light" th:href="@{/StudentMenu}"> <b>BACK</b></a>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+	integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

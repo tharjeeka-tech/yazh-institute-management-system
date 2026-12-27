@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>COURSE SIGNUP PAGE</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+	 integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+	 
+
+	 <style>
+	 body{
+	 			margin: 0;
+	 		    background-image:url("/p_img/sky.jpg") ;
+	 		  	background-size: cover;
+	 			background-position: center;
+	             font-family: Arial, sans-serif;
+	         	min-height:100vh;
+	 			overflow-y:auto;
+	             align-items: center;
+	             color:black;
+	             text-align: center;
+	 			
+	 		}
+			.logo{
+							width:30px;
+							height:30px;
+						}
+	 		
+	 		h1{
+	 			margin:20px;
+	 			color:darkblue;
+	 		}
+	 		.btn{
+	 			margin:15px;
+	 		}
+	 		
+	 		.btn:hover{
+	 			color:gray;}
+	 </style>
+
+	 
+  </head>
+  
+  
+  <body>
+	<nav class="navbar navbar-expand-lg bg-secondary">
+			<div class="container-fluid">
+				<a><img src="/p_img/logo.png" alt="logo" class="logo"></a>
+				 <a class="navbar-brand" href="#"><b>YAZH ACADEMY</b></a>
+				  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+				      <span class="navbar-toggler-icon"></span>
+				  </button>
+				  <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+				      <div class="navbar-nav">
+				          <a class="nav-link active" aria-current="page" href="#"></a>
+				          <a class="nav-link" href="#">🏢</a>
+				          <a class="nav-link" href="#">ADDRESS: No.12/30, Main Street,Colombo.</a>
+				      </div>
+				  </div>
+				  
+				  <div >	 
+				  	  <ul class="navbar-nav">
+				  		  <li class="nav-item">
+				  				<span id='t'></span>
+				  				<a class="btn btn-outline-light"  th:href="@{/Admin}"><b>BACK</b></a>
+				  		  </li>
+				  	  </ul>
+				  </div>		  
+			</div>
+	</nav>
+	
+	<div class="container">
+		
+			<div th:if="${res}"
+					     th:classappend="${res.contains('ALREADY IN DB')} ? 
+						 'alert alert-danger alert-dismissible fade show mt-3' : 
+						 'alert alert-success alert-dismissible fade show mt-3'" 
+						 role="alert">
+						
+						 <span th:text="${res}"></span>
+						 <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="close" ></button>
+			</div>
+		
+	  <h1><b>COURSE SIGNUP</b></h1>
+<form th:action="@{/insertCourse}" th:object="${insertDto}" method="post">
+	
+	  <div class="mb-3">
+	    <label class="form-label">COURSE ID</label>
+	    <input type="number" th:field="*{course_id}" class="form-control" required >
+		<span th:if="${#fields.hasErrors('course_id')}" th:errors="*{course_id}"  
+								 class="text-danger"> </span>
+	  </div>
+	  <div class="mb-3">
+	    <label class="form-label">COURSE NAME</label>
+	    <input type="text" th:field="*{course_name}" class="form-control" required >
+		<span th:if="${#fields.hasErrors('course_name')}" th:errors="*{course_name}"  
+										 class="text-danger"> </span>
+	  </div>
+	  <div class="mb-3">
+		<label class="form-label">COURSE DURATION</label>
+		<input type="number" th:field="*{course_duration}" class="form-control" required>
+		<span th:if="${#fields.hasErrors('course_duration')}" th:errors="*{course_duration}"  
+										 class="text-danger"> </span>
+	  </div>
+	  <div class="mb-3">
+	  		<label  class="form-label">COURSE FEE</label>
+	  		<input type="number" th:field="*{course_fee}" class="form-control" required >
+			<span th:if="${#fields.hasErrors('course_fee')}" th:errors="*{course_fee}"  
+											 class="text-danger"> </span>
+	  </div>
+	  <button type="submit" class="btn btn-primary">Submit</button>	  
+	 
+</form>	  
+<a href="/CourseEdit" class="btn btn-warning"><small>if you want to change anything, then go inside➡️</small></a>
+
+      	
+	</div>
+	
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+	integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

@@ -1,0 +1,146 @@
+
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SEMISTER EXAM DETAILS AND RESULTS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+	integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+	<style>
+		 		body{
+		 				margin: 20px;
+		 			    background-image:url("/p_img/smokeyblue.jpg") ;
+		 			  	background-size: cover;
+		 				background-position: center;
+		 		        font-family: Arial, sans-serif;
+		 		    	min-height:100vh;
+		 				overflow-y:auto;
+		 		        color:black;
+		 		  		
+		 			}
+					.btn{
+						background-color:darkblue;
+						align:center;
+						margin:50px;
+					}
+					
+					h1{
+						padding:20px;
+					}
+					
+					td:hover{
+						background-color:yellow;
+						cursor:pointer;
+					}
+					table{
+						margin:20px;
+					}
+		</style>			
+	
+  </head>
+  <body>
+	<div class="container text-center">
+	    <h1><strong>SUBJECT & EXAM DETAILS</strong></h1>
+	<table class="table table-striped-columns">
+		<h3><small>Table-01: </small>SUBJECT DETAILS</h3>
+	  <thead class="table-dark">
+		<tr>
+			  <th scope="col">#</th>
+		      <th scope="col">1ST YEAR</th>
+		      <th scope="col">2ND YEAR</th>
+		      <th scope="col">3RD YEAR</th>
+		</tr>
+	  </thead>
+	  <tbody>
+		<tr class="table">
+		      <th scope="row">1st Semester</th>
+		      <td onclick="showSubjects('1-1')">jan-may</td>
+		      <td onclick="showSubjects('2-1')">jan-may</td>
+		      <td onclick="showSubjects('3-1')">jan-may</td>
+		</tr>
+		<tr  class="table">
+			  <th scope="row">2nd Semester</th>
+			  <td onclick="showSubjects('1-2')">july-nov</td>
+			  <td onclick="showSubjects('2-2')">july-nov</td>
+			  <td onclick="showSubjects('3-2')">july-nov</td>
+		</tr>
+	  </tbody>
+	</table>
+	
+		<table class="table table-striped-columns">
+			<h3><small>Table-02: </small>EXAM DETAILS</h3>
+			<thead>
+				<tr>
+					<th>SEMESTER 01</th>
+					<th>SEMESTER 02</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>june</td>
+					<td>december</td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+	<a class="btn btn-outline-light" th:href="@{/StudentMenu}"><b>BACK</b></a>
+	
+	<div class="container">
+	<div id="subjectTable" class="mt-5"></div>
+	</div>
+	<script>
+
+	function showSubjects(sem){
+
+	const subjects = {
+
+	    "1-1": ["Programming Fundamentals", "HTML", "Computer Basics"],
+	    "1-2": ["Cascading Style Sheet", "Cyber Security I", "Digital Logic"],
+	    
+	    "2-1": ["Java Programming", "Database Systems", "Operating Systems"],
+	    "2-2": ["Web Development", "Software Engineering", "Computer Networks"],
+	    
+	    "3-1": ["Spring Boot", "Machine Learning", "Cloud Computing"],
+	    "3-2": ["Project Work", "AI Fundamentals", "Cyber Security II"]
+	};
+
+	const subjectList = subjects[sem];
+
+	let tableHTML = `
+	<h3 class="mt-4">Subjects</h3>
+	<table class="table table-bordered">
+	<thead class="table-dark">
+	<tr>
+	<th>#</th>
+	<th>Subject Name</th>
+	</tr>
+	</thead>
+	<tbody>
+	`;
+
+	subjectList.forEach((sub, index) => {
+	tableHTML += `
+	<tr>
+	<td>${index + 1}</td>
+	<td>${sub}</td>
+	</tr>
+	`;
+	});
+
+	tableHTML += `
+	</tbody>
+	</table>
+	`;
+
+	document.getElementById("subjectTable").innerHTML = tableHTML;
+
+	}
+
+	</script>
+	
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+	integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

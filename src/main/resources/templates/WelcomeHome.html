@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WELCOME PAGE</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+	integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+	
+	<style>
+		
+		body{
+					padding:0;
+					margin: 0;
+		            background-image:url("/p_img/smokeyblue.jpg") ;
+		            background-size: cover;
+					background-position: center;
+		            font-family: Arial, sans-serif;
+		            min-height:100vh;
+					overflow-y:auto;
+		            align-items: center;
+		            color:black;
+		            text-align: center;
+					
+				}
+				
+				img{
+					margin-top:100px;
+					width:500px;
+					height:500px;
+				}
+				
+				h1{
+					margin-top:30px;
+					color:black ;
+					padding:20px;
+					font-style:bold;
+				}
+				.logo{
+								width:30px;
+								height:30px;
+							}
+				 
+	</style>
+	
+	
+	
+  </head>
+  <body>
+	<nav class="navbar navbar-expand-lg bg-secondary">
+	  <div class="container-fluid">
+		<!--<img src="/p_img/logo.png" alt="logo" class="logo">-->
+	    <a class="navbar-brand" href="#"><b>YAZH ACADEMY</b></a>
+	    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+	      <span class="navbar-toggler-icon"></span>
+	    </button>
+	    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+	      <div class="navbar-nav">
+	        <a class="nav-link active" aria-current="page" href="#"></a>
+	        <a class="nav-link" href="#">🏢</a>
+	       <a class="nav-link" href="#">ADDRESS: No.12/30, Main Street,Colombo.</a>
+	        <!-- <a class="nav-link disabled" aria-disabled="true">Disabled</a>-->
+	      </div>
+	    </div>
+		<div >	 
+		   <ul class="navbar-nav">
+				  <li class="nav-item">
+				  	<span id='t'></span>
+				  </li>
+		   </ul>
+	   </div>
+	  </div>
+	</nav>
+	
+	
+	
+	<div class="row g-3">
+	  <div class="col">
+		<img src=" /p_img/cam1.png" alt="office" class="office-img">
+	  </div>
+	  <div class="col">
+		<h1><b>YAZH ACADEMY</b></h1>
+		<p>		
+		 Yazh Academy is a skill-focused learning institute dedicated to shaping confident, industry-ready professionals.
+		 We believe education should go beyond theory—our goal is to equip students with practical knowledge,
+		 real-world exposure, and strong career guidance.
+
+		At Yazh Academy, we offer job-oriented training programs designed to meet current industry standards.
+		 Our curriculum emphasizes hands-on learning, project-based training, and continuous skill development, 
+		 ensuring students are prepared for real workplace challenges.
+
+		<div>We focus on building:
+		<br>
+		✅ Strong technical fundamentals
+		<br>
+		✅ Problem-solving and logical thinking
+		<br>
+		✅ Communication and professional skills
+		<br>
+		✅ Career readiness and interview confidence</div>
+		<br>
+		Our experienced trainers follow a student-centric approach, providing personalized mentoring and continuous support. Whether you are a beginner, graduate, or working professional, Yazh Academy helps you upgrade your skills and move forward with confidence.
+
+		<div>Our Mission
+		To empower students with practical skills and industry-relevant knowledge that lead to meaningful careers.
+		</div>
+
+		<div>Our Vision
+		To become a trusted academy known for quality training, career transformation, and student success.
+	    </div></p>
+		  <div><a href="/Home" class="btn"><b>GO TO HOME➡️</b> </a></div>
+	  </div>
+	</div>
+	
+	<script>
+		               function dt() {
+		                   const d = new Date();
+
+		                const opt = {
+		                   
+		                       weekday: 'long',
+		                       year: 'numeric',
+		                       month: 'long',
+		                       day: 'numeric',
+		                       hour: '2-digit',
+		                       minute: '2-digit',
+		                       second: '2-digit',
+		                       hour:'2-digit'
+		                   };
+						
+
+		                   document.getElementById('t').innerText =d;
+		               }
+
+		               setInterval(dt, 1000);
+		               dt();
+		 </script> 
+		 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+	integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

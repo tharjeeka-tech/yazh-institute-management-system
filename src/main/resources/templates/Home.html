@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HOME PAGE</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+	integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+	
+	<style>
+			
+			body{
+						
+						margin: 0;
+			            background-image:url("/p_img/smokeyblue.jpg") ;
+			            background-size: cover;
+						background-position: center;
+			            font-family: Arial, sans-serif;
+			            min-height:100vh;
+						overflow-y:auto;
+			            align-items: center;
+			            color:black;
+			            text-align: center;
+						
+					}
+					.logo{
+									width:30px;
+									height:30px;
+								}
+					.card{
+							margin-top:50px;
+							width:700px;
+							height:500px;
+							margin-left:200px
+						}
+									
+					img{
+								
+								width:285px;
+								height:300px;
+							}				
+									
+					h4{
+						color:darkblue;
+						font-style:bold;
+					}	
+					
+					h1{
+						margin-top:20px;
+						font-style:bold;
+					}	
+					.btn {
+						           padding: 12px 25px;
+						           background: #b5d4e3;
+						           color: rgb(46, 43, 43);
+						           text-decoration: none;
+						           border-radius: 10px;
+						           font-size: 15px;
+								   padding:10px;
+								   margin:15px;
+						       
+						       }
+
+						       .btn:hover {
+						           background: #85abc9;
+						       }	
+	</style>				
+  </head>
+  <body>
+    
+	<nav class="navbar navbar-expand-lg bg-secondary">
+		  <div class="container-fluid">
+			<a><img src="/p_img/logo.png" alt="logo" class="logo"></a>
+		    <a class="navbar-brand" href="#"><b>YAZH ACADEMY</b></a>
+		    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+		      <span class="navbar-toggler-icon"></span>
+		    </button>
+		    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+		      <div class="navbar-nav">
+		        <a class="nav-link active" aria-current="page" href="#"></a>
+		        <a class="nav-link" href="#">🏢</a>
+		       <a class="nav-link" href="#">ADDRESS: No.12/30, Main Street,Colombo.</a>
+		      </div>
+		    </div>
+			
+			<div >	 
+				 <ul class="navbar-nav">
+					  <li class="nav-item">
+					  	  <span id='t'></span>
+					  	  <a class="btn btn-secondary" th:href="@{/}"><b>BACK</b></a>
+					  </li>
+				 </ul>
+		   </div>
+		  </div>
+	</nav>
+	      <h1><b>WELCOME TO OUR FAMILY!</b></h1>
+	<div class="row g-3">
+	<div class="col">
+		<div class="card" style="width: 18rem;">
+			<img src="/p_img/admin1.png" alt="office" class="office-img">
+		  <div class="card-body">
+			<h4>ADMINS ONLY!</h4>
+		    <!--<p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>-->
+			<div><a href="/Admin" class="btn">HERE YOU GO!</a></div>
+		  </div>
+		</div>
+	</div>
+	<div class="col">	
+		<div class="card" style="width: 18rem;">
+			<img src="/p_img/student.png" alt="office" class="office-img">
+			<div class="card-body">
+				<h4><b>STUDENTS REGISTRATION HERE!</b></h4>
+				
+		<!--<p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>-->
+		
+		<div><a href="/StuLogin" class="btn">ADMISSION</a></div>
+		</div>
+	</div>
+		
+	</div>
+		
+	
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+	 integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

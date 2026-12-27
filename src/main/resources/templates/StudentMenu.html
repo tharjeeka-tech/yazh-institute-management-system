@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>STUDENTS MENU</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+	integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+	<style>
+		body{
+				margin: 0;
+			    background-color:gray ;
+			  	background-size: cover;
+				background-position: center;
+		        font-family: Arial, sans-serif;
+		    	min-height:100vh;
+				overflow-y:auto;
+		        align-items: center;
+		        color:black;
+		        text-align: center;			
+			}
+			.logo{
+				width:30px;
+				height:30px;
+			}
+			
+			.col{
+				background-color:darkblue;
+				color:white;
+			}
+			ul{
+				padding:20px;
+			}
+			.img-high{
+				width:150px;
+				height:150px;
+			}
+			.col-md-4{
+				margin:10px;
+			}
+			.person{
+				width:100px;
+				height:100px;
+				border-radius: 50px;
+			}
+	</style>
+	
+	
+  </head>
+  <body>
+	
+	<div class="container-fluid">
+	    <div class="row">
+
+	        <!-- Sidebar -->
+	        <div class="col-md-3 col-lg-2 bg-primary text-white min-vh-100 p-3">
+	            <h4><strong>YAZH ACADEMY</strong></h4>
+				<a><img src="/p_img/person.jpg" alt="person" class="person"></a>
+	            <ul class="nav flex-column mt-4">
+	                <li class="nav-item"><a class="nav-link text-white" href="/courseDetails">COURSE DETAILS</a></li>
+	                <li class="nav-item"><a class="nav-link text-white" href="/Subject_exam">SUBJECTS & EXAMS' RESULTS</a></li>
+	                <li class="nav-item"><a class="nav-link text-white" href="#">ABOUT SUBMISSION</a></li>
+	                <li class="nav-item"><a class="nav-link text-white" href="/tutorial">TUTORIALS</a></li>
+	            </ul>
+				<a class="btn btn-danger" th:href="@{/}" onclick="return confirm('Are you sure you want to logout?');">
+					   <strong>LOGOUT</strong></a>
+	        </div>
+
+	        <!-- Main Content -->
+	        <div class="col-md-9 col-lg-10 p-4 bg-light">
+
+	            <h3><strong>Check Your Profile</strong></h3>
+
+	            <!-- Profile Card -->
+	            <div class="card mb-4">
+	                <div class="card-body d-flex justify-content-between align-items-center">
+	                    <div>
+	                        <h5>Hi!</h5>
+	                        <p>You have completed 70% of your tasks.</p>
+	                        <button class="btn btn-warning">See Goals</button>
+	                    </div>
+	                    <img src="/p_img/high.png" class="img-high">
+	                </div>
+	            </div>
+
+	            <!-- Assignments Section -->
+	            <h4>Your Assignments</h4>
+
+	            <div class="row">
+	                <div class="col-md-4">
+	                    <div class="card p-3">
+	                        <h6>HTML</h6>
+	                        <div class="progress">
+	                            <div class="progress-bar bg-success" style="width: 80%"></div>
+	                        </div>
+	                    </div>
+	                </div>
+
+	                <div class="col-md-4">
+	                    <div class="card p-3">
+	                        <h6>CSS</h6>
+	                        <div class="progress">
+	                            <div class="progress-bar bg-info" style="width: 50%"></div>
+	                        </div>
+	                    </div>
+	                </div>
+
+	                <div class="col-md-4">
+	                    <div class="card p-3">
+	                        <h6>Java Script</h6>
+	                        <div class="progress">
+	                            <div class="progress-bar bg-warning" style="width: 40%"></div>
+	                        </div>
+	                    </div>
+	                </div>
+	
+					<div class="col-md-4">
+						<div class="card p-3">
+						    <h6>Java</h6>
+						    <div class="progress">
+						         <div class="progress-bar bg-info" style="width: 60%"></div>
+						    </div>
+						</div>
+					 </div>
+					 
+					 
+					 <div class="col-md-4">
+					 	  <div class="card p-3">
+					 	       <h6>HTML + Bootsrap</h6>
+					 	        <div class="progress">
+					 	             <div class="progress-bar bg-success" style="width: 90%"></div>
+					 	        </div>
+					 	  </div>
+			         </div>
+					 
+					 <div class="col-md-4">
+					 	 <div class="card p-3">
+					 		 <h6>HTML + Bootsrap + thymeleaf</h6>
+					 		 <div class="progress">
+					 			 <div class="progress-bar bg-secondary" style="width: 75%"></div>
+					 		 </div>
+					 	 </div>
+					 </div>
+					 
+	            </div>
+	        </div>
+
+	    </div>
+	</div>
+
+	
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+	integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
